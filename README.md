@@ -196,6 +196,10 @@ graph TB
   <img src="https://komarev.com/ghpvc/?username=vimalsamdramathanvs&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <sub>📫 <a href="mailto:vimalsamudramathanvs@gmail.com"><b>vimalsamudramathanvs@gmail.com</b></a> &nbsp;•&nbsp; 🐙 <a href="https://github.com/vimalsamdramathanvs"><b>@vimalsamdramathanvs</b></a></sub>
+</p>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:0F2027,100:0D1117&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
