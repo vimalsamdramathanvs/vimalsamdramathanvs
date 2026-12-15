@@ -153,6 +153,26 @@ graph TB
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/vimalsamdramathanvs">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vimalsamdramathanvs&bg_color=0D1117&color=00F5D4&line=00F5D4&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+
+### 🐟 Git Koi
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./koi/koi-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./koi/koi-light.gif" />
+    <img src="./koi/koi-light.gif" width="256" alt="Git Koi swimming in a pond — every contribution leaves a ripple" />
+  </picture>
+  <br />
+  <sub><i>Every contribution leaves a ripple.</i></sub>
+</div>
+
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
 
 ### 🌐 Connect
@@ -160,6 +180,9 @@ graph TB
 <p align="center">
   <a href="https://github.com/vimalsamdramathanvs">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub" />
+  </a>&nbsp;
+  <a href="mailto:vimalsamudramathanvs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" />
   </a>&nbsp;
   <a href="https://github.com/vimalsamdramathanvs?tab=followers">
     <img src="https://img.shields.io/github/followers/vimalsamdramathanvs?label=Followers&style=for-the-badge&color=00F5D4&labelColor=0D1117" alt="Followers" />
