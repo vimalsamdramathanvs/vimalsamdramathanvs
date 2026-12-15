@@ -178,7 +178,13 @@ graph TB
 ### 🌐 Connect
 
 <p align="center">
-  <a href="https://github.com/vimalsamdramathanvs">
+  <a href="https://www.linkedin.com/in/vimal-samdramathan-v-s-tech/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
+  </a>&nbsp;
+  <a href="https://www.youtube.com/@hackersofhackathons" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=00F5D4" alt="YouTube" />
+  </a>&nbsp;
+  <a href="https://github.com/vimalsamdramathanvs" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub" />
   </a>&nbsp;
   <a href="mailto:vimalsamudramathanvs@gmail.com">
