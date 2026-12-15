@@ -155,7 +155,7 @@ graph TB
 
 <p align="center">
   <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vimalsamdramathanvs&bg_color=0D1117&color=00F5D4&line=00F5D4&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vimalsamdramathanvs&theme=tokyonight" width="95%" alt="Contribution Profile Details" />
   </a>
 </p>
 
