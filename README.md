@@ -1,27 +1,27 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F2027,100:00F5D4&height=210&section=header&text=Vimal%20Samdramathan%20V%20S&fontSize=42&fontColor=E6EDF3&fontAlignY=38&desc=AI%20Agent%20Infrastructure%20%E2%80%A2%20Real-Time%20Forensics%20%E2%80%A2%20Systems%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:2A0409,100:DC2626&height=215&section=header&text=Vimal%20Samdramathan%20V%20S&fontSize=42&fontColor=F4F4F5&fontAlignY=38&desc=AI%20Agent%20Infrastructure%20%E2%80%A2%20Real-Time%20Forensics%20%E2%80%A2%20Systems%20Engineering&descAlignY=58&descSize=16&descColor=FCA5A5&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
   <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=860&lines=Building+Least-Privilege+MCP+Gateways+%26+Verifiable+Agent+IR;Engineering+Real-Time+Voice+Forensics+%26+Multi-Agent+Risk+Systems;Rust+%E2%80%A2+Go+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Applied+LLMs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=FF2E4C&center=true&vCenter=true&width=860&lines=Building+Least-Privilege+MCP+Gateways+%26+Verifiable+Agent+IR;Engineering+Real-Time+Voice+Forensics+%26+Multi-Agent+Risk+Systems;Rust+%E2%80%A2+Go+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Applied+LLMs" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vimal-samdramathan-v-s-tech/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=FF2E4C" alt="LinkedIn" />
   </a>&nbsp;
   <a href="https://www.youtube.com/@hackersofhackathons" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=00F5D4" alt="YouTube" />
+    <img src="https://img.shields.io/badge/YouTube-09090B?style=for-the-badge&logo=youtube&logoColor=FF2E4C" alt="YouTube" />
   </a>&nbsp;
   <a href="mailto:vimalsamudramathanvs@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=FF2E4C" alt="Email" />
   </a>&nbsp;
   <a href="https://github.com/vimalsamdramathanvs?tab=followers">
-    <img src="https://img.shields.io/github/followers/vimalsamdramathanvs?label=Followers&style=for-the-badge&color=00F5D4&labelColor=0D1117" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/vimalsamdramathanvs?label=Followers&style=for-the-badge&color=DC2626&labelColor=09090B" alt="Followers" />
   </a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=vimalsamdramathanvs&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=vimalsamdramathanvs&color=DC2626&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
@@ -53,14 +53,37 @@
 
 ---
 
+### 📊 Live Contribution Telemetry
+<sub>Powered directly by GitHub GraphQL API (`contributionsCollection`) — synced every 6 hours</sub>
+
+<p align="center">
+  <img src="./.github/assets/telemetry.svg" width="100%" alt="GitHub Contribution Telemetry" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/vimalsamdramathanvs">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vimalsamdramathanvs&langs_count=8&layout=compact&hide_border=true&bg_color=09090B&title_color=FF2E4C&text_color=F4F4F5&border_color=7F1D1D" alt="Top Languages" />
+  </a>
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
 ### 🚀 Flagship Projects
 
 | System | Focus | Stack | Activity |
 | :--- | :--- | :---: | :---: |
-| [**Neural-OG**](https://github.com/vimalsamdramathanvs/Neural-OG) | Enterprise real-time voice-clone detection, call telemetry forensics & dynamic risk scoring | `TypeScript` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/Neural-OG?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
-| [**Sentinel-MP-AI**](https://github.com/vimalsamdramathanvs/Sentinel-MP-AI) | National MPLADS risk intelligence, fraud detection & multi-agent oversight | `TypeScript` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/Sentinel-MP-AI?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
-| [**gemma4-indic-codemix**](https://github.com/vimalsamdramathanvs/gemma4-indic-codemix) | Indic code-mixed language modeling and experimentation with Gemma | `Python` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/gemma4-indic-codemix?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
-| [**NeuralDefend-SDKs-Voicecall**](https://github.com/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall) | Voicecall fraud defense SDKs and real-time integrations | `SDK` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
+| [**Neural-OG**](https://github.com/vimalsamdramathanvs/Neural-OG) | Enterprise real-time voice-clone detection, call telemetry forensics & dynamic risk scoring | `TypeScript` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/Neural-OG?style=flat-square&color=DC2626&labelColor=09090B&label=updated) |
+| [**Sentinel-MP-AI**](https://github.com/vimalsamdramathanvs/Sentinel-MP-AI) | National MPLADS risk intelligence, fraud detection & multi-agent oversight | `TypeScript` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/Sentinel-MP-AI?style=flat-square&color=DC2626&labelColor=09090B&label=updated) |
+| [**gemma4-indic-codemix**](https://github.com/vimalsamdramathanvs/gemma4-indic-codemix) | Indic code-mixed language modeling and experimentation with Gemma | `Python` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/gemma4-indic-codemix?style=flat-square&color=DC2626&labelColor=09090B&label=updated) |
+| [**NeuralDefend-SDKs-Voicecall**](https://github.com/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall) | Voicecall fraud defense SDKs and real-time integrations | `SDK` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall?style=flat-square&color=DC2626&labelColor=09090B&label=updated) |
 
 ---
 
@@ -95,7 +118,7 @@
 ### 🕸️ Architecture & Skill Matrix
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#0D1117', 'lineColor': '#30363D', 'textColor': '#E6EDF3', 'fontSize': '15px', 'fontFamily': 'Segoe UI, sans-serif'}, 'flowchart': {'nodeSpacing': 28, 'rankSpacing': 55, 'padding': 18, 'curve': 'basis'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#09090B', 'lineColor': '#3F3F46', 'textColor': '#F4F4F5', 'fontSize': '15px', 'fontFamily': 'Segoe UI, sans-serif'}, 'flowchart': {'nodeSpacing': 28, 'rankSpacing': 55, 'padding': 18, 'curve': 'basis'}}}%%
 graph TB
     Core(("⚡ Vimal's Stack"))
 
@@ -145,33 +168,22 @@ graph TB
     L3 -..- E1
     S1 -..- S2
 
-    classDef hub fill:#00F5D4,stroke:#0FF,stroke-width:3px,color:#0D1117,font-weight:bold,font-size:17px
-    classDef aiHub fill:#7C3AED,stroke:#A78BFA,stroke-width:2px,color:#FFFFFF,font-weight:bold
-    classDef secHub fill:#DC2626,stroke:#F87171,stroke-width:2px,color:#FFFFFF,font-weight:bold
-    classDef langHub fill:#0284C7,stroke:#38BDF8,stroke-width:2px,color:#FFFFFF,font-weight:bold
-    classDef engHub fill:#059669,stroke:#34D399,stroke-width:2px,color:#FFFFFF,font-weight:bold
-
-    classDef aiNode fill:#2E1065,stroke:#8B5CF6,stroke-width:1.5px,color:#E9D5FF
-    classDef secNode fill:#450A0A,stroke:#EF4444,stroke-width:1.5px,color:#FEE2E2
-    classDef langNode fill:#082F49,stroke:#0EA5E9,stroke-width:1.5px,color:#E0F2FE
-    classDef engNode fill:#022C22,stroke:#10B981,stroke-width:1.5px,color:#D1FAE5
+    classDef hub fill:#FF1E3C,stroke:#FCA5A5,stroke-width:3px,color:#FFFFFF,font-weight:bold,font-size:17px
+    classDef primaryHub fill:#991B1B,stroke:#EF4444,stroke-width:2px,color:#FFFFFF,font-weight:bold
+    classDef darkHub fill:#18181B,stroke:#DC2626,stroke-width:2px,color:#F4F4F5,font-weight:bold
+    classDef redNode fill:#2A0409,stroke:#EF4444,stroke-width:1.5px,color:#FEE2E2
+    classDef obsidianNode fill:#09090B,stroke:#7F1D1D,stroke-width:1.5px,color:#E4E4E7
 
     class Core hub
-    class AI aiHub
-    class SEC secHub
-    class LANG langHub
-    class ENG engHub
-    class A1,A2,A3 aiNode
-    class S1,S2 secNode
-    class L1,L2,L3,L4 langNode
-    class E1,E2 engNode
+    class AI,SEC primaryHub
+    class LANG,ENG darkHub
+    class A1,A2,A3,S1,S2 redNode
+    class L1,L2,L3,L4,E1,E2 obsidianNode
 
-    linkStyle 0,1,2,3 stroke:#00F5D4,stroke-width:3px
-    linkStyle 4,5,6 stroke:#8B5CF6,stroke-width:2px
-    linkStyle 7,8 stroke:#EF4444,stroke-width:2px
-    linkStyle 9,10,11,12 stroke:#38BDF8,stroke-width:2px
-    linkStyle 13,14 stroke:#10B981,stroke-width:2px
-    linkStyle 15,16,17,18,19 stroke:#484F58,stroke-width:1px,stroke-dasharray:4
+    linkStyle 0,1,2,3 stroke:#FF1E3C,stroke-width:3px
+    linkStyle 4,5,6,7,8 stroke:#DC2626,stroke-width:2px
+    linkStyle 9,10,11,12,13,14 stroke:#7F1D1D,stroke-width:2px
+    linkStyle 15,16,17,18,19 stroke:#52525B,stroke-width:1px,stroke-dasharray:4
 ```
 
 ---
@@ -183,39 +195,6 @@ graph TB
     <img src="https://skillicons.dev/icons?i=rust,go,ts,py,js,react,nextjs,nodejs,html,css,tailwind,docker,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
   </a>
 </p>
-
----
-
-### 📊 Live GitHub Telemetry
-
-<p align="center">
-  <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vimalsamdramathanvs&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4" alt="GitHub Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://github-readme-stats.vercel.app/api?username=vimalsamdramathanvs&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=00F5D4" alt="Vimal's GitHub Stats" />
-  </a>
-  <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vimalsamdramathanvs&langs_count=8&count_private=true&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4" alt="Top Languages" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vimalsamdramathanvs&theme=tokyonight" width="95%" alt="Contribution Profile Details" />
-  </a>
-</p>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
 
 ---
 
@@ -238,5 +217,5 @@ graph TB
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:0F2027,100:0D1117&height=100&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:2A0409,100:09090B&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>

@@ -15,13 +15,13 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate GitHub Contributions Grid Snake
+      - name: Generate GitHub Contributions Grid Snake (Crimson Dark)
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#FF1E3C&color_dots=#E4E4E7,#FCA5A5,#EF4444,#B91C1C,#7F1D1D
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FF1E3C&color_dots=#18181B,#450A0A,#991B1B,#DC2626,#FF2E4C
 
       - name: Deploy Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
