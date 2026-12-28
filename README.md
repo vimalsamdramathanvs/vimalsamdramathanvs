@@ -70,11 +70,11 @@
 <!-- LATEST_REPOS:START -->
 | Repository | Description | Language | Type | Last Push |
 | :--- | :--- | :---: | :---: | :---: |
-| [**whynot**](https://github.com/vimalsamdramathanvs/whynot) | Find out why a command works in your terminal but fails in cron or CI, with… | `Go` | `OSS Fork` | `2026-12-28` |
-| [**ScopeGate**](https://github.com/vimalsamdramathanvs/ScopeGate) | Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit… | `Rust` | `OSS Fork` | `2026-12-28` |
-| [**Mumbai_commute-disruption**](https://github.com/vimalsamdramathanvs/Mumbai_commute-disruption) | AURA is an open-source, real-time Mumbai suburban railway & BEST bus… | `TypeScript` | `OSS Fork` | `2026-12-28` |
+| [**ScopeGate**](https://github.com/vimalsamdramathanvs/ScopeGate) | Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit identit… | `—` | `OSS Fork` | `2026-12-28` |
+| [**whynot**](https://github.com/vimalsamdramathanvs/whynot) | Find out why a command works in your terminal but fails in cron or CI, with pro… | `—` | `OSS Fork` | `2026-12-28` |
+| [**Mumbai_commute-disruption**](https://github.com/vimalsamdramathanvs/Mumbai_commute-disruption) | AURA is an open-source, real-time Mumbai suburban railway & BEST bus disruption… | `—` | `OSS Fork` | `2026-12-28` |
 | [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2026-12-28` |
-| [**gographctx**](https://github.com/vimalsamdramathanvs/gographctx) | Single-binary, zero-dependency code graph indexer & confidence-aware MCP… | `Go` | `OSS Fork` | `2026-12-27` |
+| [**gographctx**](https://github.com/vimalsamdramathanvs/gographctx) | Single-binary, zero-dependency code graph indexer & confidence-aware MCP server… | `—` | `OSS Fork` | `2026-12-27` |
 <!-- LATEST_REPOS:END -->
 
 ---
@@ -83,11 +83,11 @@
 <sub>Live stream of recent commits, PRs, and discussions</sub>
 
 <!-- RECENT_ACTIVITY:START -->
-- **`2026-12-28`** — Commented on thread in [**ScopeGate**](https://github.com/Bappaditya-kuilya/ScopeGate)
-- **`2026-12-28`** — Commented on thread in [**whynot**](https://github.com/thecodeworm/whynot)
-- **`2026-12-28`** — Commented on thread in [**spring-idempotency**](https://github.com/dmitriy-iliyov/spring-idempotency)
-- **`2026-12-28`** — Opened PR in [**ScopeGate**](https://github.com/Bappaditya-kuilya/ScopeGate)
-- **`2026-12-28`** — Merged PR in [**Mumbai_commute-disruption**](https://github.com/CoderSoham345/Mumbai_commute-disruption)
+- **`2026-12-28`** — Opened [PR #48](https://github.com/Bappaditya-kuilya/ScopeGate) in [**ScopeGate**](https://github.com/Bappaditya-kuilya/ScopeGate)
+- **`2026-12-28`** — Merged [PR #1](https://github.com/vimalsamdramathanvs/vimalsamdramathanvs) in [**vimalsamdramathanvs**](https://github.com/vimalsamdramathanvs/vimalsamdramathanvs)
+- **`2026-12-28`** — Opened [PR #1](https://github.com/vimalsamdramathanvs/vimalsamdramathanvs) in [**vimalsamdramathanvs**](https://github.com/vimalsamdramathanvs/vimalsamdramathanvs)
+- **`2026-12-28`** — Commented on [#29](https://github.com/Bappaditya-kuilya/ScopeGate/issues/29) in [**ScopeGate**](https://github.com/Bappaditya-kuilya/ScopeGate)
+- **`2026-12-28`** — Commented on [#129](https://github.com/thecodeworm/whynot/pull/129) in [**whynot**](https://github.com/thecodeworm/whynot)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
