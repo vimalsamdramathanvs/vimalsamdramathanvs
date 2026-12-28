@@ -1,37 +1,96 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F2027,100:00F5D4&height=200&section=header&text=Vimal%20Samdramathan%20V%20S&fontSize=42&fontColor=E6EDF3&fontAlignY=38&desc=AI%20Systems%20%E2%80%A2%20Multi-Agent%20Architectures%20%E2%80%A2%20Full-Stack%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F2027,100:00F5D4&height=210&section=header&text=Vimal%20Samdramathan%20V%20S&fontSize=42&fontColor=E6EDF3&fontAlignY=38&desc=AI%20Agent%20Infrastructure%20%E2%80%A2%20Real-Time%20Forensics%20%E2%80%A2%20Systems%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
   <a href="https://github.com/vimalsamdramathanvs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=850&lines=Building+Real-Time+AI+%26+Fraud+Defense+Systems;Architecting+Multi-Agent+Intelligence+%26+Risk+Pipelines;TypeScript+%E2%80%A2+Python+%E2%80%A2+Go+%E2%80%A2+LLM+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=860&lines=Building+Least-Privilege+MCP+Gateways+%26+Verifiable+Agent+IR;Engineering+Real-Time+Voice+Forensics+%26+Multi-Agent+Risk+Systems;Rust+%E2%80%A2+Go+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Applied+LLMs" alt="Typing SVG" />
   </a>
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/vimal-samdramathan-v-s-tech/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
+  </a>&nbsp;
+  <a href="https://www.youtube.com/@hackersofhackathons" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=00F5D4" alt="YouTube" />
+  </a>&nbsp;
+  <a href="mailto:vimalsamudramathanvs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" />
+  </a>&nbsp;
+  <a href="https://github.com/vimalsamdramathanvs?tab=followers">
+    <img src="https://img.shields.io/github/followers/vimalsamdramathanvs?label=Followers&style=for-the-badge&color=00F5D4&labelColor=0D1117" alt="Followers" />
+  </a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=vimalsamdramathanvs&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
-### ⚡ System Overview
+---
+
+### ⚡ Engineering Focus
 
 <table>
   <tr>
-    <td width="52" align="center">🛡️</td>
-    <td><strong>AI &amp; Fraud Defense</strong> — Engineering real-time voice-clone detection, call telemetry forensics, and dynamic risk scoring consoles for enterprise workflows.</td>
+    <td width="50%" valign="top">
+      <h4>🛡️ Agent Infrastructure &amp; Security</h4>
+      Architecting least-privilege MCP gateways (Cedar policy, Biscuit tokens), hash-verifiable agent execution trajectories, and zero-dependency code-graph indexers in <strong>Rust</strong> and <strong>Go</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎙️ AI &amp; Real-Time Fraud Defense</h4>
+      Engineering real-time voice-clone detection, call telemetry forensics, dynamic risk scoring consoles, and developer-ready voicecall SDKs for enterprise workflows.
+    </td>
   </tr>
   <tr>
-    <td width="52" align="center">🧠</td>
-    <td><strong>Multi-Agent Oversight</strong> — Designing autonomous, multi-agent risk intelligence and fraud detection pipelines for high-stakes decision-making.</td>
-  </tr>
-  <tr>
-    <td width="52" align="center">🔬</td>
-    <td><strong>LLM &amp; Indic AI Research</strong> — Experimenting with open-weight models (Gemma) for Indic code-mixed language understanding and applied NLP.</td>
-  </tr>
-  <tr>
-    <td width="52" align="center">⚙️</td>
-    <td><strong>Full-Stack &amp; SDKs</strong> — Shipping production TypeScript applications, Python AI services, Go binaries, and developer-friendly SDK integrations.</td>
+    <td width="50%" valign="top">
+      <h4>🧠 Multi-Agent Risk &amp; Civic Systems</h4>
+      Designing multi-agent oversight pipelines for public-sector fraud detection alongside real-time urban transit disruption analyzers in <strong>TypeScript</strong> and <strong>React</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔬 Applied LLMs &amp; Developer Tooling</h4>
+      Fine-tuning open-weight models (Gemma) for Indic code-mixed NLP and shipping CLI/diagnostic tools that explain why commands fail across terminal, cron, and CI.
+    </td>
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+---
+
+### 🚀 Flagship Projects
+
+| System | Focus | Stack | Activity |
+| :--- | :--- | :---: | :---: |
+| [**Neural-OG**](https://github.com/vimalsamdramathanvs/Neural-OG) | Enterprise real-time voice-clone detection, call telemetry forensics & dynamic risk scoring | `TypeScript` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/Neural-OG?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
+| [**Sentinel-MP-AI**](https://github.com/vimalsamdramathanvs/Sentinel-MP-AI) | National MPLADS risk intelligence, fraud detection & multi-agent oversight | `TypeScript` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/Sentinel-MP-AI?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
+| [**gemma4-indic-codemix**](https://github.com/vimalsamdramathanvs/gemma4-indic-codemix) | Indic code-mixed language modeling and experimentation with Gemma | `Python` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/gemma4-indic-codemix?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
+| [**NeuralDefend-SDKs-Voicecall**](https://github.com/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall) | Voicecall fraud defense SDKs and real-time integrations | `SDK` | ![Last Commit](https://img.shields.io/github/last-commit/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall?style=flat-square&color=00F5D4&labelColor=0D1117&label=updated) |
+
+---
+
+### 🔄 Recently Active Repositories
+<sub>Automatically synced every 6 hours via GitHub Actions (original projects &amp; open-source contributions)</sub>
+
+<!-- LATEST_REPOS:START -->
+| Repository | Description | Language | Type | Last Push |
+| :--- | :--- | :---: | :---: | :---: |
+| [**whynot**](https://github.com/vimalsamdramathanvs/whynot) | Find out why a command works in your terminal but fails in cron or CI, with… | `Go` | `OSS Fork` | `2026-12-28` |
+| [**ScopeGate**](https://github.com/vimalsamdramathanvs/ScopeGate) | Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit… | `Rust` | `OSS Fork` | `2026-12-28` |
+| [**Mumbai_commute-disruption**](https://github.com/vimalsamdramathanvs/Mumbai_commute-disruption) | AURA is an open-source, real-time Mumbai suburban railway & BEST bus… | `TypeScript` | `OSS Fork` | `2026-12-28` |
+| [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2026-12-28` |
+| [**gographctx**](https://github.com/vimalsamdramathanvs/gographctx) | Single-binary, zero-dependency code graph indexer & confidence-aware MCP… | `Go` | `OSS Fork` | `2026-12-27` |
+<!-- LATEST_REPOS:END -->
+
+---
+
+### 📡 Recent GitHub Activity
+<sub>Live stream of recent commits, PRs, and discussions</sub>
+
+<!-- RECENT_ACTIVITY:START -->
+- **`2026-12-28`** — Commented on thread in [**ScopeGate**](https://github.com/Bappaditya-kuilya/ScopeGate)
+- **`2026-12-28`** — Commented on thread in [**whynot**](https://github.com/thecodeworm/whynot)
+- **`2026-12-28`** — Commented on thread in [**spring-idempotency**](https://github.com/dmitriy-iliyov/spring-idempotency)
+- **`2026-12-28`** — Opened PR in [**ScopeGate**](https://github.com/Bappaditya-kuilya/ScopeGate)
+- **`2026-12-28`** — Merged PR in [**Mumbai_commute-disruption**](https://github.com/CoderSoham345/Mumbai_commute-disruption)
+<!-- RECENT_ACTIVITY:END -->
+
+---
 
 ### 🕸️ Architecture & Skill Matrix
 
@@ -40,24 +99,25 @@
 graph TB
     Core(("⚡ Vimal's Stack"))
 
-    AI{{"🤖 AI & Agents"}}
+    AI{{"🤖 AI & Agent Infra"}}
     SEC{{"🛡️ Risk & Forensics"}}
     LANG{{"💻 Languages"}}
     ENG{{"⚙️ Systems & Web"}}
 
-    A1(("🕵️ Multi-Agent\nSystems"))
-    A2(("🧬 Gemma & LLM\nFine-Tuning"))
-    A3(("🎙️ Voice & Audio\nIntelligence"))
+    A1(("🔌 MCP Gateways &\nCode Graphs"))
+    A2(("📜 Verifiable\nTrajectory IR"))
+    A3(("🧬 Gemma & Indic\nNLP"))
 
-    S1(("📡 Call Telemetry\nForensics"))
-    S2(("📊 Dynamic Risk\nScoring"))
+    S1(("🎙️ Voice-Clone &\nCall Forensics"))
+    S2(("📊 Multi-Agent\nRisk Scoring"))
 
-    L1(("🟦 TypeScript"))
-    L2(("🐍 Python"))
-    L3(("🐹 Go"))
+    L1(("🦀 Rust"))
+    L2(("🐹 Go"))
+    L3(("🟦 TypeScript"))
+    L4(("🐍 Python"))
 
-    E1(("⚛️ React &\nFull-Stack"))
-    E2(("🔌 SDKs &\nAPIs"))
+    E1(("⚛️ React &\nNext.js"))
+    E2(("🛠️ CLIs &\nSDKs"))
 
     Core === AI
     Core === SEC
@@ -74,15 +134,16 @@ graph TB
     LANG --- L1
     LANG --- L2
     LANG --- L3
+    LANG --- L4
 
     ENG --- E1
     ENG --- E2
 
-    A3 -..- S1
-    A1 -..- S2
-    L1 -..- E1
+    L1 -..- A1
     L2 -..- A2
-    L3 -..- E2
+    L4 -..- A3
+    L3 -..- E1
+    S1 -..- S2
 
     classDef hub fill:#00F5D4,stroke:#0FF,stroke-width:3px,color:#0D1117,font-weight:bold,font-size:17px
     classDef aiHub fill:#7C3AED,stroke:#A78BFA,stroke-width:2px,color:#FFFFFF,font-weight:bold
@@ -102,39 +163,28 @@ graph TB
     class ENG engHub
     class A1,A2,A3 aiNode
     class S1,S2 secNode
-    class L1,L2,L3 langNode
+    class L1,L2,L3,L4 langNode
     class E1,E2 engNode
 
     linkStyle 0,1,2,3 stroke:#00F5D4,stroke-width:3px
     linkStyle 4,5,6 stroke:#8B5CF6,stroke-width:2px
     linkStyle 7,8 stroke:#EF4444,stroke-width:2px
-    linkStyle 9,10,11 stroke:#38BDF8,stroke-width:2px
-    linkStyle 12,13 stroke:#10B981,stroke-width:2px
-    linkStyle 14,15,16,17,18 stroke:#484F58,stroke-width:1px,stroke-dasharray:4
+    linkStyle 9,10,11,12 stroke:#38BDF8,stroke-width:2px
+    linkStyle 13,14 stroke:#10B981,stroke-width:2px
+    linkStyle 15,16,17,18,19 stroke:#484F58,stroke-width:1px,stroke-dasharray:4
 ```
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-### 🚀 Featured Systems
-
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [**Neural-OG**](https://github.com/vimalsamdramathanvs/Neural-OG) | Enterprise real-time voice-clone detection, call telemetry forensics & dynamic risk scoring | `TypeScript` |
-| [**Sentinel-MP-AI**](https://github.com/vimalsamdramathanvs/Sentinel-MP-AI) | National MPLADS risk intelligence, fraud detection & multi-agent oversight | `TypeScript` |
-| [**gemma4-indic-codemix**](https://github.com/vimalsamdramathanvs/gemma4-indic-codemix) | Indic code-mixed language modeling and experimentation with Gemma | `Python` · `Jupyter` |
-| [**NeuralDefend-SDKs-Voicecall**](https://github.com/vimalsamdramathanvs/NeuralDefend-SDKs-Voicecall) | Voicecall fraud defense SDKs and real-time integrations | `SDK` |
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+---
 
 ### 💻 Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,py,go,js,react,nextjs,nodejs,html,css,tailwind,git,github,vscode,linux,docker&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=rust,go,ts,py,js,react,nextjs,nodejs,html,css,tailwind,docker,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+---
 
 ### 📊 Live GitHub Telemetry
 
@@ -159,7 +209,15 @@ graph TB
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vimalsamdramathanvs/vimalsamdramathanvs/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+---
 
 ### 🐟 Git Koi
 
@@ -173,28 +231,7 @@ graph TB
   <sub><i>Every contribution leaves a ripple.</i></sub>
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-### 🌐 Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/vimal-samdramathan-v-s-tech/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="https://www.youtube.com/@hackersofhackathons" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=00F5D4" alt="YouTube" />
-  </a>&nbsp;
-  <a href="https://github.com/vimalsamdramathanvs" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub" />
-  </a>&nbsp;
-  <a href="mailto:vimalsamudramathanvs@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" />
-  </a>&nbsp;
-  <a href="https://github.com/vimalsamdramathanvs?tab=followers">
-    <img src="https://img.shields.io/github/followers/vimalsamdramathanvs?label=Followers&style=for-the-badge&color=00F5D4&labelColor=0D1117" alt="Followers" />
-  </a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=vimalsamdramathanvs&color=00f5d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+---
 
 <p align="center">
   <sub>📫 <a href="mailto:vimalsamudramathanvs@gmail.com"><b>vimalsamudramathanvs@gmail.com</b></a> &nbsp;•&nbsp; 🐙 <a href="https://github.com/vimalsamdramathanvs"><b>@vimalsamdramathanvs</b></a></sub>
