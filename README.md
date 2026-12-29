@@ -70,11 +70,11 @@
 <!-- LATEST_REPOS:START -->
 | Repository | Description | Language | Type | Last Push |
 | :--- | :--- | :---: | :---: | :---: |
-| [**Veeria**](https://github.com/vimalsamdramathanvs/Veeria) | A desktop IDE for building with AI agents. Know what your agent changed without… | `—` | `OSS Fork` | `2026-12-29` |
+| [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2026-12-29` |
+| [**ScopeGate**](https://github.com/vimalsamdramathanvs/ScopeGate) | Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit identit… | `—` | `OSS Fork` | `2026-12-29` |
+| [**Smart-Link-Intelligence**](https://github.com/vimalsamdramathanvs/Smart-Link-Intelligence) | Behavior-aware smart link shortener with adaptive routing, visitor analytics, c… | `—` | `OSS Fork` | `2026-12-29` |
 | [**SOS_System-of-Support**](https://github.com/vimalsamdramathanvs/SOS_System-of-Support) | An offline-first, privacy-focused emergency resource finder for Indian communit… | `—` | `OSS Fork` | `2026-12-29` |
-| [**Pinakin**](https://github.com/vimalsamdramathanvs/Pinakin) | A Linux Wayland screen recorder and screenshot tool written in Rust. It is cont… | `—` | `OSS Fork` | `2026-12-29` |
-| [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2026-12-28` |
-| [**ScopeGate**](https://github.com/vimalsamdramathanvs/ScopeGate) | Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit identit… | `—` | `OSS Fork` | `2026-12-28` |
+| [**Veeria**](https://github.com/vimalsamdramathanvs/Veeria) | A desktop IDE for building with AI agents. Know what your agent changed without… | `—` | `OSS Fork` | `2026-12-29` |
 <!-- LATEST_REPOS:END -->
 
 ---
@@ -83,11 +83,11 @@
 <sub>Live stream of recent commits, PRs, and discussions</sub>
 
 <!-- RECENT_ACTIVITY:START -->
-- **`2026-12-29`** — Opened [PR #73](https://github.com/nishtha-agarwal-211/SOS_System-of-Support) in [**SOS_System-of-Support**](https://github.com/nishtha-agarwal-211/SOS_System-of-Support)
-- **`2026-12-29`** — Forked [**SOS_System-of-Support**](https://github.com/nishtha-agarwal-211/SOS_System-of-Support)
-- **`2026-12-29`** — Commented on [#181](https://github.com/youngoat911/Pinakin/pull/181) in [**Pinakin**](https://github.com/youngoat911/Pinakin)
-- **`2026-12-28`** — Created branch `feat/export-gif-132` in [**Pinakin**](https://github.com/vimalsamdramathanvs/Pinakin)
-- **`2026-12-28`** — Created branch `feat/files-create-documents` in [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams)
+- **`2026-12-29`** — Pushed 1 commit on `feat/export-gif-132` to [**Pinakin**](https://github.com/vimalsamdramathanvs/Pinakin)
+- **`2026-12-29`** — Merged [PR #224](https://github.com/Pranshu640/Veeria) in [**Veeria**](https://github.com/Pranshu640/Veeria)
+- **`2026-12-28`** — Pushed 1 commit on `feat/95-monsoon-weather-toggle` to [**Mumbai_commute-disruption**](https://github.com/vimalsamdramathanvs/Mumbai_commute-disruption)
+- **`2026-12-28`** — Created branch `feat/95-monsoon-weather-toggle` in [**Mumbai_commute-disruption**](https://github.com/vimalsamdramathanvs/Mumbai_commute-disruption)
+- **`2026-12-29`** — Merged [PR #1946](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
