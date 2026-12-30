@@ -70,11 +70,11 @@
 <!-- LATEST_REPOS:START -->
 | Repository | Description | Language | Type | Last Push |
 | :--- | :--- | :---: | :---: | :---: |
-| [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2026-12-29` |
+| [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2026-12-30` |
+| [**Smart-Link-Intelligence**](https://github.com/vimalsamdramathanvs/Smart-Link-Intelligence) | Behavior-aware smart link shortener with adaptive routing, visitor analytics, c… | `—` | `OSS Fork` | `2026-12-30` |
+| [**DoxDock**](https://github.com/vimalsamdramathanvs/DoxDock) | Private, offline-first PDF and image tools that run 100% in your browser. No up… | `—` | `OSS Fork` | `2026-12-30` |
 | [**ScopeGate**](https://github.com/vimalsamdramathanvs/ScopeGate) | Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit identit… | `—` | `OSS Fork` | `2026-12-29` |
-| [**Smart-Link-Intelligence**](https://github.com/vimalsamdramathanvs/Smart-Link-Intelligence) | Behavior-aware smart link shortener with adaptive routing, visitor analytics, c… | `—` | `OSS Fork` | `2026-12-29` |
 | [**SOS_System-of-Support**](https://github.com/vimalsamdramathanvs/SOS_System-of-Support) | An offline-first, privacy-focused emergency resource finder for Indian communit… | `—` | `OSS Fork` | `2026-12-29` |
-| [**Veeria**](https://github.com/vimalsamdramathanvs/Veeria) | A desktop IDE for building with AI agents. Know what your agent changed without… | `—` | `OSS Fork` | `2026-12-29` |
 <!-- LATEST_REPOS:END -->
 
 ---
@@ -83,11 +83,11 @@
 <sub>Live stream of recent commits, PRs, and discussions</sub>
 
 <!-- RECENT_ACTIVITY:START -->
-- **`2026-12-29`** — Pushed 1 commit on `feat/storyline-tab` to [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams)
-- **`2026-12-29`** — Pushed 1 commit on `feat/storyline-tab` to [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams)
-- **`2026-12-29`** — Pushed 1 commit on `feat/flow-zoom-a11y` to [**Veeria**](https://github.com/vimalsamdramathanvs/Veeria)
-- **`2026-12-29`** — Pushed 1 commit on `feat/storyline-tab` to [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams)
-- **`2026-12-29`** — Pushed 1 commit on `feat/export-gif-132` to [**Pinakin**](https://github.com/vimalsamdramathanvs/Pinakin)
+- **`2026-12-30`** — Commented on [#1949](https://github.com/danieldaeschle/rusty-teams/pull/1949) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
+- **`2026-12-30`** — Merged [PR #2208](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
+- **`2026-12-30`** — Commented on [#240](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/240) in [**Smart-Link-Intelligence**](https://github.com/Kuldeeep18/Smart-Link-Intelligence)
+- **`2026-12-30`** — Opened [PR #2208](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
+- **`2026-12-30`** — Opened [PR #240](https://github.com/Kuldeeep18/Smart-Link-Intelligence) in [**Smart-Link-Intelligence**](https://github.com/Kuldeeep18/Smart-Link-Intelligence)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
