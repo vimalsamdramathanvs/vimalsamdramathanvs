@@ -71,10 +71,10 @@
 | Repository | Description | Language | Type | Last Push |
 | :--- | :--- | :---: | :---: | :---: |
 | [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams) | A fast, native Microsoft Teams chat client. | `Rust` | `OSS Fork` | `2027-01-02` |
+| [**Veeria**](https://github.com/vimalsamdramathanvs/Veeria) | A desktop IDE for building with AI agents. Know what your agent changed without… | `—` | `OSS Fork` | `2027-01-02` |
 | [**devfabric**](https://github.com/vimalsamdramathanvs/devfabric) | DevFabric is an open-source AI-powered developer tools platform exploring code… | `—` | `OSS Fork` | `2027-01-02` |
 | [**NodeFlow**](https://github.com/vimalsamdramathanvs/NodeFlow) | An interactive, browser-first system design simulator and learning platform — d… | `—` | `OSS Fork` | `2027-01-01` |
 | [**EventBuddy-TGW**](https://github.com/vimalsamdramathanvs/EventBuddy-TGW) | An AI-powered Smart Event Management Platform that integrates multiple collabor… | `—` | `OSS Fork` | `2027-01-01` |
-| [**SOS_System-of-Support**](https://github.com/vimalsamdramathanvs/SOS_System-of-Support) | An offline-first, privacy-focused emergency resource finder for Indian communit… | `—` | `OSS Fork` | `2027-01-01` |
 <!-- LATEST_REPOS:END -->
 
 ---
@@ -83,11 +83,11 @@
 <sub>Live stream of recent commits, PRs, and discussions</sub>
 
 <!-- RECENT_ACTIVITY:START -->
-- **`2027-01-02`** — Opened [PR #2446](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
-- **`2027-01-02`** — Opened [PR #2445](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
-- **`2027-01-02`** — Opened [PR #2444](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
-- **`2027-01-02`** — Commented on [#1236](https://github.com/danieldaeschle/rusty-teams/issues/1236) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
-- **`2027-01-02`** — Opened [PR #2442](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
+- **`2026-12-31`** — Pushed 1 commit on `feat/manage-channel-2139` to [**rusty-teams**](https://github.com/vimalsamdramathanvs/rusty-teams)
+- **`2027-01-02`** — Merged [PR #2444](https://github.com/danieldaeschle/rusty-teams) in [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)
+- **`2027-01-02`** — Merged [PR #79](https://github.com/MeridionLabs/NodeFlow) in [**NodeFlow**](https://github.com/MeridionLabs/NodeFlow)
+- **`2027-01-01`** — Created branch `feat/discover-ts-class-methods` in [**devfabric**](https://github.com/vimalsamdramathanvs/devfabric)
+- **`2027-01-01`** — Created branch `feat/highlight-reported-lines` in [**devfabric**](https://github.com/vimalsamdramathanvs/devfabric)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
